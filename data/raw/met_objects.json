@@ -1,0 +1,2092 @@
+[
+  {
+    "objectID": 472562,
+    "isHighlight": true,
+    "accessionNumber": "17.190.715a, b",
+    "accessionYear": "1917",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/md/original/DT119.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/md/web-large/DT119.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/md/original/DT2581.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DT243244.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/DT233513.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715abs02.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715abs05.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715abs04.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715abs03.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/md17.190.715.AV1.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715as1.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715as6.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/md17.190.715.AV2.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-715abs06.jpg",
+      "https://images.metmuseum.org/CRDImages/md/original/sf17-190-238+715ab.jpg"
+    ],
+    "constituents": null,
+    "department": "Medieval Art",
+    "objectName": "Reliquary",
+    "title": "The Fieschi Morgan Staurotheke",
+    "culture": "Byzantine",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "early 9th century",
+    "objectBeginDate": 800,
+    "objectEndDate": 835,
+    "medium": "Gilded silver, gold, enamel worked in cloisonn\u00e9, and niello",
+    "dimensions": "Overall (with lid): 1 1/16 x 4 1/16 x 2 13/16 in. (2.7 x 10.3 x 7.1 cm)\r\nlid only: 2 13/16 x 3 7/8 x 1/8 in. (7.1 x 9.8 x 0.3 cm)\r\nvessel only: 7/8 x 2 15/16 x 4 in. (2.2 x 7.5 x 10.1 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": "with lid",
+        "elementMeasurements": {
+          "Height": 2.7,
+          "Length": 10.3,
+          "Width": 7.1
+        }
+      },
+      {
+        "elementName": "Other",
+        "elementDescription": "vessel only",
+        "elementMeasurements": {
+          "Height": 2.2,
+          "Length": 10.1,
+          "Width": 7.5
+        }
+      },
+      {
+        "elementName": "Other",
+        "elementDescription": "lid only",
+        "elementMeasurements": {
+          "Length": 9.8,
+          "Thickness": 0.3,
+          "Width": 7.1
+        }
+      }
+    ],
+    "creditLine": "Gift of J. Pierpont Morgan, 1917",
+    "geographyType": "Made in",
+    "city": "Constantinople (?)",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Enamels-Cloisonn\u00e9",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-02-07T04:59:02.893Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/472562",
+    "tags": [
+      {
+        "term": "Christ",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q642420"
+      },
+      {
+        "term": "Virgin Mary",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000032",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q345"
+      },
+      {
+        "term": "Crucifixion",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300404300",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q3235597"
+      },
+      {
+        "term": "Saints",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300150555",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q43115"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q24910792",
+    "isTimelineWork": true,
+    "GalleryNumber": "303"
+  },
+  {
+    "objectID": 448663,
+    "isHighlight": false,
+    "accessionNumber": "32.33",
+    "accessionYear": "1932",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP120820.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP120820.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/is/original/DT5044.jpg",
+      "https://images.metmuseum.org/CRDImages/is/original/sf32-33a.jpg",
+      "https://images.metmuseum.org/CRDImages/is/original/sf32-33b.jpg"
+    ],
+    "constituents": null,
+    "department": "Islamic Art",
+    "objectName": "Bowl",
+    "title": "Bowl",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "15th century",
+    "objectBeginDate": 1400,
+    "objectEndDate": 1499,
+    "medium": "Stonepaste; painted in blue and black under transparent glaze",
+    "dimensions": "H. 2 15/16 in. (7.5 cm)\r\nDiam. 5 7/8 in. (14.9 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Diameter": 14.9225,
+          "Height": 7.4613
+        }
+      }
+    ],
+    "creditLine": "Purchase,  V. Everit Macy Gift, 1932",
+    "geographyType": "Attributed to",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "Iran or Central Asia",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Ceramics",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-01-30T04:54:21.21Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/448663",
+    "tags": [
+      {
+        "term": "Dragons",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300375726",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q7559"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116275478",
+    "isTimelineWork": true,
+    "GalleryNumber": "455"
+  },
+  {
+    "objectID": 764095,
+    "isHighlight": false,
+    "accessionNumber": "2018.652.5",
+    "accessionYear": "2018",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-18755-007.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-18755-007.jpg",
+    "additionalImages": [],
+    "constituents": [
+      {
+        "constituentID": 169986,
+        "role": "Artist",
+        "name": "Unknown",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+        "gender": ""
+      }
+    ],
+    "department": "The American Wing",
+    "objectName": "Painting",
+    "title": "Christ Carrying the Cross, called \"The Lord of the Fall\"",
+    "culture": "Peru (Cuzco)",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Unknown",
+    "artistDisplayBio": "",
+    "artistSuffix": "Cuzco Artist (Peru, second half 18th century)",
+    "artistAlphaSort": "Unknown",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q24238356",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500125274",
+    "objectDate": "ca. 1770\u201375",
+    "objectBeginDate": 1770,
+    "objectEndDate": 1775,
+    "medium": "Oil and gold on canvas",
+    "dimensions": "65 \u00d7 48 in. (165.1 \u00d7 121.9 cm)",
+    "measurements": [
+      {
+        "elementName": "Framed",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 174.5,
+          "Width": 131
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 165.10033,
+          "Width": 121.92024
+        }
+      }
+    ],
+    "creditLine": "Gift of James Kung Wei Li, in memory of Ambassador and Mme Ti-Tsun Li, Republic of China, 2018",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-10-03T04:51:20.327Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/764095",
+    "tags": [
+      {
+        "term": "Angels",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300379004",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q235113"
+      },
+      {
+        "term": "Christ",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q642420"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q104413133",
+    "isTimelineWork": false,
+    "GalleryNumber": "626"
+  },
+  {
+    "objectID": 551786,
+    "isHighlight": false,
+    "accessionNumber": "35.9.20a\u2013w",
+    "accessionYear": "1935",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/2-35.9.20a\u2013w_EGDP014589-4594.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/2-35.9.20a\u2013w_EGDP014589-4594.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section1.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section2.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section3.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section4.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section5.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section6.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section7.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section8.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section9.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section10.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section11.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section12.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section13.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/35.9.20a_w_Section14.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/LC-35_9_20_Crocodiles.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/LC-35_9_20_Solar_Cycle.jpg"
+    ],
+    "constituents": null,
+    "department": "Egyptian Art",
+    "objectName": "Papyrus, funerary, Book of the Dead, Imouthes, Imhotep, Imuthes",
+    "title": "Book of the Dead of the Priest of Horus, Imhotep (Imuthes)",
+    "culture": "",
+    "period": "Early Ptolemaic Period",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "ca. 332\u2013200 B.C.",
+    "objectBeginDate": -332,
+    "objectEndDate": -200,
+    "medium": "Papyrus, ink",
+    "dimensions": "Approximate measurements (framed): L. 21.9 m (71 ft. 10 3/16 in); H. 35 cm (1 ft. 1 3/4 in.). Length previously estimated at 63 ft. (19.2 m).",
+    "measurements": [
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 2",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 150.3
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Approximate measurements",
+        "elementMeasurements": {
+          "Depth": 1920.2439,
+          "Height": 35,
+          "Length": 2190
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "Measurement from 2016 reinstallation (EMF/JK)",
+        "elementMeasurements": {
+          "Height": 35.24257,
+          "Length": 2190
+        }
+      },
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 1",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 89.5
+        }
+      },
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 6",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 148
+        }
+      },
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 5",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 608.6
+        }
+      },
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 4",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 594.4
+        }
+      },
+      {
+        "elementName": "Framed",
+        "elementDescription": "Frame 3",
+        "elementMeasurements": {
+          "Height": 38.2,
+          "Width": 606.7
+        }
+      }
+    ],
+    "creditLine": "Gift of  Edward S. Harkness, 1935",
+    "geographyType": "Probably from",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "Middle Egypt",
+    "subregion": "Meir",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-02-04T04:58:06.107Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/551786",
+    "tags": [
+      {
+        "term": "Birds",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+      },
+      {
+        "term": "Lions",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300310388",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q140"
+      },
+      {
+        "term": "Boats",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300178749",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q35872"
+      },
+      {
+        "term": "Hieratic",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300206211",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q208111"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116235183",
+    "isTimelineWork": true,
+    "GalleryNumber": "134"
+  },
+  {
+    "objectID": 729644,
+    "isHighlight": true,
+    "accessionNumber": "46.46.311",
+    "accessionYear": "1946",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP865112.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP865112.jpg",
+    "additionalImages": [],
+    "constituents": [
+      {
+        "constituentID": 86215,
+        "role": "Artist",
+        "name": "Jos\u00e9 Guadalupe Posada",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500032573",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q732526",
+        "gender": ""
+      },
+      {
+        "constituentID": 191590,
+        "role": "Artist",
+        "name": "Manuel Manilla",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500347966",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q1556749",
+        "gender": ""
+      },
+      {
+        "constituentID": 178806,
+        "role": "Publisher",
+        "name": "Antonio Vanegas Arroyo",
+        "constituentULAN_URL": "(not assigned)",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q605568",
+        "gender": ""
+      }
+    ],
+    "department": "Drawings and Prints",
+    "objectName": "Print",
+    "title": "In proof of true love, a watercarrier skeleton arguing with a woman (Posada); two skeleton angels in upper corners (Manilla)",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Jos\u00e9 Guadalupe Posada",
+    "artistDisplayBio": "Mexican, Aguascalientes 1852\u20131913 Mexico City",
+    "artistSuffix": "",
+    "artistAlphaSort": "Posada, Jos\u00e9 Guadalupe",
+    "artistNationality": "Mexican",
+    "artistBeginDate": "1852",
+    "artistEndDate": "1913",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q732526",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500032573",
+    "objectDate": "ca. 1890\u201396",
+    "objectBeginDate": 1885,
+    "objectEndDate": 1895,
+    "medium": "Type-metal engraving and letterpress",
+    "dimensions": "Sheet: 15 3/4 \u00d7 11 13/16 in. (40 \u00d7 30 cm)",
+    "measurements": [
+      {
+        "elementName": "Sheet",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 40,
+          "Width": 30
+        }
+      }
+    ],
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1946",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Prints",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-01-07T04:49:48.69Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/729644",
+    "tags": [
+      {
+        "term": "Skeletons",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300191778",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q7881"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      }
+    ],
+    "objectWikidata_URL": "",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  },
+  {
+    "objectID": 189425,
+    "isHighlight": false,
+    "accessionNumber": "07.225.147",
+    "accessionYear": "1907",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP158819.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP158819.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/es/original/MM6323.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/ES7658.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/ES8181.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 34119,
+        "role": "Maker",
+        "name": "Attributed to Jean-Fran\u00e7ois Roumier",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "department": "European Sculpture and Decorative Arts",
+    "objectName": "Paneling",
+    "title": "The Louis XV Room",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Maker",
+    "artistPrefix": "Attributed to",
+    "artistDisplayName": "Jean-Fran\u00e7ois Roumier",
+    "artistDisplayBio": "master 1788, recorded 1793",
+    "artistSuffix": "",
+    "artistAlphaSort": "Roumier Jean-Fran\u00e7ois",
+    "artistNationality": "",
+    "artistBeginDate": "1758",
+    "artistEndDate": "1823",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "ca. 1720\u201325, with later additions",
+    "objectBeginDate": 1715,
+    "objectEndDate": 1730,
+    "medium": "Carved, painted and gilded oak",
+    "dimensions": "Overall: H. 308 1/2 x W. 226 1/2 x D. 228in. (783.6 x 575.3 x 579.1cm);\r\nCrate (mirror): H. 95 1/4 x W. 112 1/2 x D. 8 in. (241.9 x 285.8 x 20.3 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 579.1,
+          "Height": 783.6,
+          "Width": 575.3
+        }
+      },
+      {
+        "elementName": "Other",
+        "elementDescription": "Crate (mirror)",
+        "elementMeasurements": {
+          "Depth": 20.32,
+          "Height": 241.9355,
+          "Width": 285.7506
+        }
+      }
+    ],
+    "creditLine": "Gift of J. Pierpont Morgan, 1906",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Woodwork",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-01-31T04:54:36.6Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/189425",
+    "tags": null,
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116374078",
+    "isTimelineWork": false,
+    "GalleryNumber": "522"
+  },
+  {
+    "objectID": 329077,
+    "isHighlight": true,
+    "accessionNumber": "47.100.80",
+    "accessionYear": "1947",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/an/original/DP-23662-001.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/an/web-large/DP-23662-001.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/an/original/DP-23662-003.jpg",
+      "https://images.metmuseum.org/CRDImages/an/original/DP-23662-002.jpg"
+    ],
+    "constituents": null,
+    "department": "Ancient West Asian Art",
+    "objectName": "Sculpture",
+    "title": "Head of a ruler",
+    "culture": "",
+    "period": "Early Bronze Age",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "ca. 2300\u20132000 BCE",
+    "objectBeginDate": -2300,
+    "objectEndDate": -2000,
+    "medium": "Copper alloy",
+    "dimensions": "13 9/16 \u00d7 8 3/8 \u00d7 9 3/16 in. (34.4 \u00d7 21.3 \u00d7 23.3 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 23.3,
+          "Height": 34.4,
+          "Weight": 19.504671,
+          "Width": 21.3
+        }
+      }
+    ],
+    "creditLine": "Rogers Fund, 1947",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "Mesopotamia",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-01-29T04:57:47.373Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/329077",
+    "tags": [
+      {
+        "term": "Heads",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300375054",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q3409626"
+      },
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29384564",
+    "isTimelineWork": true,
+    "GalleryNumber": ""
+  },
+  {
+    "objectID": 207247,
+    "isHighlight": false,
+    "accessionNumber": "1982.60.371",
+    "accessionYear": "1982",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP156648.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP156648.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/es/original/DP156645.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP156646.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP156647.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 35091,
+        "role": "Factory",
+        "name": "Chantilly",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500055294",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3398119",
+        "gender": ""
+      }
+    ],
+    "department": "European Sculpture and Decorative Arts",
+    "objectName": "Figure",
+    "title": "Shoulao",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Factory",
+    "artistPrefix": "",
+    "artistDisplayName": "Chantilly",
+    "artistDisplayBio": "French",
+    "artistSuffix": "",
+    "artistAlphaSort": "Chantilly",
+    "artistNationality": "French",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3398119",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500055294",
+    "objectDate": "ca. 1735\u201340",
+    "objectBeginDate": 1730,
+    "objectEndDate": 1745,
+    "medium": "Tin-glazed soft-paste porcelain decorataed in polychrome enamels",
+    "dimensions": "Overall (confirmed): 10 1/4 x 8 5/8 x 4 1/2 in. (26 x 21.9 x 11.4 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": "confirmed",
+        "elementMeasurements": {
+          "Depth": 11.430023,
+          "Height": 26.035051,
+          "Width": 21.907543
+        }
+      }
+    ],
+    "creditLine": "The Jack and Belle Linsky Collection, 1982",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Ceramics-Porcelain",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-01-31T04:54:36.6Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/207247",
+    "tags": [
+      {
+        "term": "Fans",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300258857",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q193220"
+      },
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Gods",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300343851",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q178885"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116310219",
+    "isTimelineWork": false,
+    "GalleryNumber": "543"
+  },
+  {
+    "objectID": 438821,
+    "isHighlight": true,
+    "accessionNumber": "51.112.2",
+    "accessionYear": "1951",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT1025.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1025.jpg",
+    "additionalImages": [],
+    "constituents": [
+      {
+        "constituentID": 161924,
+        "role": "Artist",
+        "name": "Paul Gauguin",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500011421",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q37693",
+        "gender": ""
+      }
+    ],
+    "department": "European Paintings",
+    "objectName": "Painting",
+    "title": "Ia Orana Maria (Hail Mary)",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Paul Gauguin",
+    "artistDisplayBio": "French, Paris 1848\u20131903 Atuona, Hiva Oa, Marquesas Islands",
+    "artistSuffix": "",
+    "artistAlphaSort": "Gauguin, Paul",
+    "artistNationality": "French",
+    "artistBeginDate": "1848",
+    "artistEndDate": "1903",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q37693",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500011421",
+    "objectDate": "1891",
+    "objectBeginDate": 1891,
+    "objectEndDate": 1891,
+    "medium": "Oil on canvas",
+    "dimensions": "44 3/4 x 34 1/2 in. (113.7 x 87.6 cm)",
+    "measurements": [
+      {
+        "elementName": "Framed",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 8.89,
+          "Height": 135.2553,
+          "Width": 109.8552
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 113.6652,
+          "Width": 87.6302
+        }
+      }
+    ],
+    "creditLine": "Bequest of Sam A. Lewisohn, 1951",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Paintings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-02-13T04:57:37.953Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/438821",
+    "tags": [
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      },
+      {
+        "term": "Landscapes",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+      },
+      {
+        "term": "Angels",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300379004",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q235113"
+      },
+      {
+        "term": "Virgin Mary",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000032",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q345"
+      },
+      {
+        "term": "Jesus",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q302"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q1118465",
+    "isTimelineWork": true,
+    "GalleryNumber": "825"
+  },
+  {
+    "objectID": 436102,
+    "isHighlight": false,
+    "accessionNumber": "1977.1.1",
+    "accessionYear": "1977",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-1410-001.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-1410-001.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1977_1_1-IRR_full.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1977_1_1-IRRDetail.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1977_1_1-XRAYDetail.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1977_1_1_Xray_full.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 161810,
+        "role": "Artist",
+        "name": "Gerard David",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500025998",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q333380",
+        "gender": ""
+      }
+    ],
+    "department": "European Paintings",
+    "objectName": "Painting",
+    "title": "Virgin and Child with Four Angels",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Gerard David",
+    "artistDisplayBio": "Netherlandish, Oudewater ca. 1455\u20131523 Bruges",
+    "artistSuffix": "",
+    "artistAlphaSort": "David, Gerard",
+    "artistNationality": "Netherlandish",
+    "artistBeginDate": "1455",
+    "artistEndDate": "1523",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q333380",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500025998",
+    "objectDate": "ca. 1510\u201315",
+    "objectBeginDate": 1510,
+    "objectEndDate": 1515,
+    "medium": "Oil on wood",
+    "dimensions": "24 7/8 x 15 3/8 in. (63.2 x 39.1 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 63.2,
+          "Width": 39.1
+        }
+      }
+    ],
+    "creditLine": "Gift of Mr. and Mrs. Charles Wrightsman, 1977",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Paintings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-02-04T04:58:06.107Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/436102",
+    "tags": [
+      {
+        "term": "Musical Instruments",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300041620",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q34379"
+      },
+      {
+        "term": "Harps",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300042047",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q47369"
+      },
+      {
+        "term": "Angels",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300379004",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q235113"
+      },
+      {
+        "term": "Madonna and Child",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000052",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q9309699"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q7934007",
+    "isTimelineWork": true,
+    "GalleryNumber": "636"
+  },
+  {
+    "objectID": 824771,
+    "isHighlight": true,
+    "accessionNumber": "2019.138.4",
+    "accessionYear": "2019",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-001.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-18368-001.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-003.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-004.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-005.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-006.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-007.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-008.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-009.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-010.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-011.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-012.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-013.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-014.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-015.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-016.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-017.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-018.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-019.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-020.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-021.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-022.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-023.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP-18368-024.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 162647,
+        "role": "Artist",
+        "name": "Elisabeth Louise Vig\u00e9e Le Brun",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500010070",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q213163",
+        "gender": "Female"
+      },
+      {
+        "constituentID": 166362,
+        "role": "Sitter",
+        "name": "Marie Antoinette, Queen of France",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500122363",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q47365",
+        "gender": ""
+      }
+    ],
+    "department": "Drawings and Prints",
+    "objectName": "Drawing",
+    "title": "Marie Antoinette in a Park",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Elisabeth Louise Vig\u00e9e Le Brun",
+    "artistDisplayBio": "French, Paris 1755\u20131842 Paris",
+    "artistSuffix": "",
+    "artistAlphaSort": "Vig\u00e9e Le Brun, Elisabeth Louise",
+    "artistNationality": "French",
+    "artistBeginDate": "1755",
+    "artistEndDate": "1842",
+    "artistGender": "Female",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q213163",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500010070",
+    "objectDate": "ca. 1780\u201381",
+    "objectBeginDate": 1775,
+    "objectEndDate": 1786,
+    "medium": "Black chalk, stumped, and white chalk; framing lines in black chalk",
+    "dimensions": "Sheet: 23 3/16 \u00d7 15 7/8 in. (58.9 \u00d7 40.4 cm)",
+    "measurements": [
+      {
+        "elementName": "Sheet",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 58.9,
+          "Width": 40.4
+        }
+      }
+    ],
+    "creditLine": "Bequest of Mrs. Charles Wrightsman, 2019",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Drawings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-07-04T04:50:30.83Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/824771",
+    "tags": [
+      {
+        "term": "Marie Antoinette",
+        "AAT_URL": "http://vocab.getty.edu/page/ulan/500122363",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q47365"
+      },
+      {
+        "term": "Queens",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025483",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q16511993"
+      },
+      {
+        "term": "Portraits",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q96195214",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  },
+  {
+    "objectID": 310453,
+    "isHighlight": true,
+    "accessionNumber": "1978.409",
+    "accessionYear": "1978",
+    "isPublicDomain": false,
+    "primaryImage": "",
+    "primaryImageSmall": "",
+    "additionalImages": [],
+    "constituents": [
+      {
+        "constituentID": 231450,
+        "role": "Artist",
+        "name": "Songye artist and nganga (ritual specialist)",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "department": "The Michael C. Rockefeller Wing",
+    "objectName": "Male figure",
+    "title": "Nkishi (community power figure)",
+    "culture": "Songye peoples",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Songye artist and nganga (ritual specialist)",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "Songye artist and nganga (ritual specialist)",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "19th\u2013first half of 20th century",
+    "objectBeginDate": 1800,
+    "objectEndDate": 1950,
+    "medium": "Wood, copper, brass, iron, fiber, snakeskin, leather, fur, feathers, mud, resin",
+    "dimensions": "H. 39 \u00d7 W. 10 1/2 \u00d7 D. 11 in. (99.1 \u00d7 26.7 \u00d7 27.9 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 27.940056,
+          "Height": 99.060196,
+          "Width": 26.670053
+        }
+      }
+    ],
+    "creditLine": "Purchase, Mrs. Charles Engelhard and Mary R. Morgan Gifts and Rogers Fund, 1978",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "Democratic Republic of the Congo",
+    "region": "Lomami River region",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Wood-Sculpture",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-12-20T04:50:39.43Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/310453",
+    "tags": [
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Ritual Objects",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300312158",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q2820111"
+      }
+    ],
+    "objectWikidata_URL": "",
+    "isTimelineWork": false,
+    "GalleryNumber": "344"
+  },
+  {
+    "objectID": 437422,
+    "isHighlight": false,
+    "accessionNumber": "1974.348",
+    "accessionYear": "1974",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT10776.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT10776.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1974_348-2.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-1974_348-3.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 162301,
+        "role": "Artist",
+        "name": "Guido Reni",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500030334",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q109061",
+        "gender": ""
+      }
+    ],
+    "department": "European Paintings",
+    "objectName": "Painting",
+    "title": "Charity",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Guido Reni",
+    "artistDisplayBio": "Italian, Bologna 1575\u20131642 Bologna",
+    "artistSuffix": "",
+    "artistAlphaSort": "Reni, Guido",
+    "artistNationality": "Italian",
+    "artistBeginDate": "1575",
+    "artistEndDate": "1642",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q109061",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500030334",
+    "objectDate": "ca. 1630",
+    "objectBeginDate": 1625,
+    "objectEndDate": 1635,
+    "medium": "Oil on canvas",
+    "dimensions": "54 x 41 3/4 in. (137.2 x 106 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 137.2,
+          "Width": 106
+        }
+      }
+    ],
+    "creditLine": "Gift of Mr. and Mrs. Charles Wrightsman, 1974",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Paintings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-01-15T04:50:28.29Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/437422",
+    "tags": [
+      {
+        "term": "Children",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025945",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q7569"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      },
+      {
+        "term": "Allegory",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300055866",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q18535"
+      },
+      {
+        "term": "Nursing",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300379905",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q174876"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19911778",
+    "isTimelineWork": true,
+    "GalleryNumber": "620"
+  },
+  {
+    "objectID": 206965,
+    "isHighlight": false,
+    "accessionNumber": "1982.60.50",
+    "accessionYear": "1982",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP336058.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP336058.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/es/original/DP346105.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP168630.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP168631.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP168632.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP169990.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP169991.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 33705,
+        "role": "Maker",
+        "name": "Clockmaker: Ferdinand Berthoud",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500337204",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q124411",
+        "gender": ""
+      },
+      {
+        "constituentID": 33485,
+        "role": "Maker",
+        "name": "Case maker: Balthazar Lieutaud",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500054678",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q2881602",
+        "gender": ""
+      },
+      {
+        "constituentID": 45502,
+        "role": "Modeler",
+        "name": "Mounts probably cast from models by Philippe II Caffieri",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500009433",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3379491",
+        "gender": ""
+      }
+    ],
+    "department": "European Sculpture and Decorative Arts",
+    "objectName": "Longcase astronomical regulator",
+    "title": "Longcase astronomical regulator",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Maker",
+    "artistPrefix": "Clockmaker:",
+    "artistDisplayName": "Ferdinand Berthoud",
+    "artistDisplayBio": "French, 1727\u20131807",
+    "artistSuffix": "",
+    "artistAlphaSort": "Berthoud Ferdinand",
+    "artistNationality": "French",
+    "artistBeginDate": "1727",
+    "artistEndDate": "1807",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q124411",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500337204",
+    "objectDate": "ca. 1768\u201370",
+    "objectBeginDate": 1763,
+    "objectEndDate": 1775,
+    "medium": "Case: oak veneered with ebony and brass, with gilt-bronze mounts; Dial: white enamel; Movement: gilded brass and steel",
+    "dimensions": "Overall: 90 1/2 \u00d7 21 \u00d7 12 3/4 in. (229.9 \u00d7 53.3 \u00d7 32.4 cm)",
+    "measurements": [
+      {
+        "elementName": "Height",
+        "elementDescription": "historic dimensions superseded",
+        "elementMeasurements": {
+          "Height": 229.87045
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 32.385063,
+          "Height": 229.87045,
+          "Width": 53.340107
+        }
+      }
+    ],
+    "creditLine": "The Jack and Belle Linsky Collection, 1982",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Horology",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-11-21T10:05:27.96Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/206965",
+    "tags": null,
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116308137",
+    "isTimelineWork": true,
+    "GalleryNumber": "540"
+  },
+  {
+    "objectID": 544740,
+    "isHighlight": true,
+    "accessionNumber": "15.2.1",
+    "accessionYear": "1915",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/DT549.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/DT549.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/eg/original/15.2.1_227910.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/15.2.1_227911.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/15.2.1_03.jpg"
+    ],
+    "constituents": null,
+    "department": "Egyptian Art",
+    "objectName": "Statue, Yuny, Renenutet, pair, menat, music",
+    "title": "Yuny and His Wife Renenutet",
+    "culture": "",
+    "period": "New Kingdom, Ramesside",
+    "dynasty": "Dynasty 19",
+    "reign": "reign of Seti I",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "ca. 1294\u20131279 B.C.",
+    "objectBeginDate": -1294,
+    "objectEndDate": -1279,
+    "medium": "Limestone, paint",
+    "dimensions": "H. 84.5 \u00d7 W. 54.5 \u00d7 D. 73 cm (33 1/4 \u00d7 21 7/16 \u00d7 28 3/4 in.)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 73,
+          "Height": 84.5,
+          "Width": 54.5
+        }
+      }
+    ],
+    "creditLine": "Rogers Fund, 1915",
+    "geographyType": "From",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "Egypt",
+    "region": "Middle Egypt",
+    "subregion": "Asyut (Assiut, Siut; Lykopolis)",
+    "locale": "Tomb of Amenhotep",
+    "locus": "Necropolis Cliff tomb, Medjdeni",
+    "excavation": "Khashaba excavations, 1913",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-12-20T04:50:39.43Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/544740",
+    "tags": [
+      {
+        "term": "Couples",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300379217",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q219160"
+      },
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      },
+      {
+        "term": "Hieroglyphs",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300028721",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q193762"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29385834",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  },
+  {
+    "objectID": 317877,
+    "isHighlight": false,
+    "accessionNumber": "1998.37",
+    "accessionYear": "1998",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ao/original/DP100984.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ao/web-large/DP100984.jpg",
+    "additionalImages": [],
+    "constituents": [
+      {
+        "constituentID": 219134,
+        "role": "Artist",
+        "name": "Northern Highlands artist",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "department": "The Michael C. Rockefeller Wing",
+    "objectName": "Cross",
+    "title": "Processional Cross",
+    "culture": "Northern Highlands region",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Northern Highlands artist",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "Northern Highlands artist",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "14th\u201315th century",
+    "objectBeginDate": 1300,
+    "objectEndDate": 1500,
+    "medium": "Brass",
+    "dimensions": "H. 10 1/2 \u00d7 W. 5 \u00d7 D. 1 in. (26.7 \u00d7 12.7 \u00d7 2.5 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Depth": 2.540005,
+          "Height": 26.670053,
+          "Width": 12.700026
+        }
+      }
+    ],
+    "creditLine": "Purchase, Elaine Rosenberg Gift and funds from various donors, 1998",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "Ethiopia",
+    "region": "Lasta region",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Metal-Sculpture",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-12-20T04:50:39.43Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/317877",
+    "tags": null,
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116282371",
+    "isTimelineWork": true,
+    "GalleryNumber": ""
+  },
+  {
+    "objectID": 544320,
+    "isHighlight": true,
+    "accessionNumber": "12.184",
+    "accessionYear": "1912",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/DP322064.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/DP322064.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/eg/original/DP322065.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/DP322066.jpg",
+      "https://images.metmuseum.org/CRDImages/eg/original/DT527.jpg"
+    ],
+    "constituents": null,
+    "department": "Egyptian Art",
+    "objectName": "Stela, Mentuwoser",
+    "title": "Stela of the Steward Mentuwoser",
+    "culture": "",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "reign": "reign of Senwosret I, year 17",
+    "portfolio": "",
+    "artistRole": "",
+    "artistPrefix": "",
+    "artistDisplayName": "",
+    "artistDisplayBio": "",
+    "artistSuffix": "",
+    "artistAlphaSort": "",
+    "artistNationality": "",
+    "artistBeginDate": "",
+    "artistEndDate": "",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "ca. 1944 B.C.",
+    "objectBeginDate": -1944,
+    "objectEndDate": -1944,
+    "medium": "Limestone, paint",
+    "dimensions": "H. 103 cm (40 9/16 in.); W. 50.5 cm (19 7/8 in.); Th. 8.3 cm (3 1/4 in.)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 103,
+          "Thickness": 8.3,
+          "Weight": 117.02803,
+          "Width": 50.5
+        }
+      }
+    ],
+    "creditLine": "Gift of Edward S. Harkness, 1912",
+    "geographyType": "Probably from",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "Northern Upper Egypt",
+    "subregion": "Abydos",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-03-06T04:54:30Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/544320",
+    "tags": [
+      {
+        "term": "Food",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300254496",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q2095"
+      },
+      {
+        "term": "Men",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+      },
+      {
+        "term": "Hieroglyphs",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300028721",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q193762"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29385782",
+    "isTimelineWork": true,
+    "GalleryNumber": "110"
+  },
+  {
+    "objectID": 200668,
+    "isHighlight": true,
+    "accessionNumber": "50.145.66",
+    "accessionYear": "1950",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/es/original/DP242660.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/es/web-large/DP242660.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/es/original/DP242663.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP242662.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP242661.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/DP236929.jpg",
+      "https://images.metmuseum.org/CRDImages/es/original/es50.145.66.AV2.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 164278,
+        "role": "Artist",
+        "name": "Jean Antoine Houdon",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500003939",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q318741",
+        "gender": ""
+      }
+    ],
+    "department": "European Sculpture and Decorative Arts",
+    "objectName": "Bust",
+    "title": "Sabine Houdon (1787\u20131836)",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Jean Antoine Houdon",
+    "artistDisplayBio": "French, Versailles 1741\u20131828 Paris",
+    "artistSuffix": "",
+    "artistAlphaSort": "Houdon, Jean Antoine",
+    "artistNationality": "French",
+    "artistBeginDate": "1741",
+    "artistEndDate": "1828",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q318741",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500003939",
+    "objectDate": "1788",
+    "objectBeginDate": 1788,
+    "objectEndDate": 1788,
+    "medium": "White marble on gray marble socle",
+    "dimensions": "Overall, without base (confirmed): H. 10 3/4 x W. 8 7/8 x D. 5 7/8 in., 20lb. (27.3 x 22.5 x 14.9 cm, 9.0719kg); Height with base (confirmed): 13 1/2 in. (34.3 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": "confirmed",
+        "elementMeasurements": {
+          "Depth": 14.92253,
+          "Height": 27.305054,
+          "Weight": 9.07194,
+          "Width": 22.542545
+        }
+      },
+      {
+        "elementName": "Other",
+        "elementDescription": "historic dimensions, superceded",
+        "elementMeasurements": {
+          "Height": 34.2901
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "historic dimensions, superceded",
+        "elementMeasurements": {
+          "Depth": 15.24,
+          "Height": 27.5,
+          "Weight": 9.0719,
+          "Width": 21.59
+        }
+      },
+      {
+        "elementName": "Overall",
+        "elementDescription": "confirmed",
+        "elementMeasurements": {
+          "Height": 34.29007
+        }
+      }
+    ],
+    "creditLine": "Bequest of Mary Stillman Harkness, 1950",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Sculpture",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-01-31T04:54:36.6Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/200668",
+    "tags": [
+      {
+        "term": "Girls",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300247581",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q3031"
+      },
+      {
+        "term": "Portraits",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29383582",
+    "isTimelineWork": true,
+    "GalleryNumber": "552"
+  },
+  {
+    "objectID": 437261,
+    "isHighlight": true,
+    "accessionNumber": "36.14a\u2013c",
+    "accessionYear": "1936",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT5549.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT5549.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/ep/original/DT5550.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-2.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-3.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-4.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-5.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-6.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-7a.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-8a.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-9.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-10.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-11.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-12.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-13.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-14.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-15.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-16.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-17.jpg",
+      "https://images.metmuseum.org/CRDImages/ep/original/LC-36_14a-c-19.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 108141,
+        "role": "Artist",
+        "name": "Joachim Patinir",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500019854",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q442491",
+        "gender": ""
+      }
+    ],
+    "department": "European Paintings",
+    "objectName": "Painting, triptych",
+    "title": "The Penitence of Saint Jerome",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Joachim Patinir",
+    "artistDisplayBio": "Netherlandish, Dinant or Bouvignes, active by 1515\u2013died 1524 Antwerp",
+    "artistSuffix": "",
+    "artistAlphaSort": "Patinir, Joachim",
+    "artistNationality": "Netherlandish",
+    "artistBeginDate": "1515",
+    "artistEndDate": "1524",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q442491",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500019854",
+    "objectDate": "ca. 1515",
+    "objectBeginDate": 1510,
+    "objectEndDate": 1520,
+    "medium": "Oil on wood",
+    "dimensions": "Shaped top: central panel, overall, with engaged frame, 46 1/4 x 32 in. (117.5 x 81.3 cm); each wing, overall, with engaged frame, 47 1/2 x 14 in. (120.7 x 35.6 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 117.5,
+          "Width": 81.3
+        }
+      }
+    ],
+    "creditLine": "Fletcher Fund, 1936",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Paintings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-12-24T04:54:53.227Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/437261",
+    "tags": [
+      {
+        "term": "Landscapes",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+      },
+      {
+        "term": "Saint Jerome",
+        "AAT_URL": "http://vocab.getty.edu/page/ulan/500060933",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q44248"
+      },
+      {
+        "term": "Saint John the Baptist",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901001056",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q40662"
+      },
+      {
+        "term": "Jesus",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901000087",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q302"
+      },
+      {
+        "term": "Baptism of Christ",
+        "AAT_URL": "http://vocab.getty.edu/page/ia/901001066",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q217048"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q19911827",
+    "isTimelineWork": true,
+    "GalleryNumber": "613"
+  },
+  {
+    "objectID": 459027,
+    "isHighlight": true,
+    "accessionNumber": "1975.1.85",
+    "accessionYear": "1975",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/rl/original/DP221483.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/rl/web-large/DP221483.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/rl/original/0347.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DT221859.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DT221864.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/174b verso DP221484.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/174b.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/rl1975.1.85.R.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DT747.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DP161203.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DP161204.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/rl1975.1.85,.86.R.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/213_50N.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/214R3M_50N.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/215R3_50N.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/ep1975.1.85.r.bw.R.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/ep1975.1.85.v.bw.R.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/DP221484.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/104r2_50H.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/106r1_50H.jpg",
+      "https://images.metmuseum.org/CRDImages/rl/original/0348.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 162010,
+        "role": "Artist",
+        "name": "Jacometto (Jacometto Veneziano)",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500020119",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q6223610",
+        "gender": ""
+      }
+    ],
+    "department": "Robert Lehman Collection",
+    "objectName": "Painting",
+    "title": "Portrait of a Woman, Possibly a Nun of San Secondo; (verso) Scene in Grisaille",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Artist",
+    "artistPrefix": "",
+    "artistDisplayName": "Jacometto (Jacometto Veneziano)",
+    "artistDisplayBio": "Italian, active Venice by ca. 1472\u2013died before 1498",
+    "artistSuffix": "",
+    "artistAlphaSort": "Jacometto (Jacometto Veneziano)",
+    "artistNationality": "Italian",
+    "artistBeginDate": "1472",
+    "artistEndDate": "1498",
+    "artistGender": "",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q6223610",
+    "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500020119",
+    "objectDate": "ca. 1485\u201395",
+    "objectBeginDate": 1480,
+    "objectEndDate": 1500,
+    "medium": "Oil on wood; (verso: oil and gold on wood)",
+    "dimensions": "Overall 4 x 2 7/8 in. (10.2 x 7.3 cm); recto and verso, painted surface 3 3/4 x 2 1/2 in. (9.5 x 6.4 cm)",
+    "measurements": [
+      {
+        "elementName": "Overall",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 10.2,
+          "Width": 7.3
+        }
+      }
+    ],
+    "creditLine": "Robert Lehman Collection, 1975",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Paintings",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2026-03-04T04:56:21.393Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/459027",
+    "tags": [
+      {
+        "term": "Portraits",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307"
+      },
+      {
+        "term": "Women",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+      }
+    ],
+    "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20182382",
+    "isTimelineWork": true,
+    "GalleryNumber": "953"
+  }
+]
